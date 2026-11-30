@@ -1,0 +1,79 @@
+/* Контейнер для спиннера загрузки */
+.spinner {
+  display: grid;
+  place-self: center;
+  min-height: 80vh;
+}
+
+/* Анимация спиннера */
+.spin {
+  width: 65px;
+  height: 65px;
+  place-self: center;
+  border: 5px solid #bdbdbd;
+  border-top-color: #4500c6;
+  border-radius: 50%;
+  animation: rotate 2s infinite;
+}
+
+/* Ключевые кадры для вращения спиннера */
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Основной контейнер страницы монеты */
+.coin {
+  padding: 0px 20px;
+}
+
+/* Блок с названием и логотипом монеты */
+.coin-name {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin: 100px auto;
+  margin-bottom: 50px;
+}
+
+/* Максимальный размер логотипа */
+.coin-name img {
+  max-width: 100px;
+}
+
+/* Стиль названия монеты */
+.coin-name p b {
+  font-size: 44px;
+  font-weight: 500;
+}
+
+/* Контейнер графика */
+.coin-chart {
+  max-width: 600px;
+  height: 250px;
+  margin: auto;
+}
+
+/* Блок с информацией о монете */
+.coin-info {
+  max-width: 600px;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Строка информации: название слева, значение справа */
+.coin-info ul {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #5f5d5f;
+  list-style: none;
+}
+
+/* Значение (правая колонка) — тонкий шрифт */
+.coin-info ul li:last-child {
+  font-weight: 300;
+}

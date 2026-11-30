@@ -1,0 +1,93 @@
+/* Контейнер навигационной панели */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 10%;
+  color: #ddd;
+  border-bottom: 2px solid #3c3c3c;
+}
+
+/* Логотип — адаптивная ширина */
+.navbar .logo {
+  width: max(12vw, 120px);
+}
+
+/* Горизонтальное меню навигации */
+.navbar ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+/* Курсор-указатель при наведении на пункты меню */
+.navbar li {
+  cursor: pointer;
+}
+
+/* Правая часть навигации: выбор валюты и кнопка */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: max(1vw, 12px);
+}
+
+/* Стили выпадающего списка валют */
+.nav-right select {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+}
+
+/* Тёмный фон для элементов выпадающего списка */
+.nav-right select option {
+  background-color: #09005c;
+  color: white;
+}
+
+/* Кнопка регистрации — белая, скруглённая */
+.nav-right button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #393939;
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Иконка-стрелка в кнопке */
+.nav-right button img {
+  width: 13px;
+}
+
+/* Адаптив для планшетов: уменьшаем отступы и кнопку */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 20px 8%;
+  }
+  .navbar button {
+    gap: 8px;
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+/* Адаптив для мобильных: скрываем меню, уменьшаем элементы */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px 5%;
+  }
+  .navbar button img {
+    width: 12px;
+  }
+  .navbar ul {
+    display: none;
+  }
+}

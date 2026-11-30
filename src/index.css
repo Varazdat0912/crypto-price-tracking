@@ -1,0 +1,46 @@
+/* Подключение шрифта Outfit из Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+/* Сброс стилей и глобальные настройки */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Outfit", sans-serif;
+}
+
+/* Убираем подчёркивание у ссылок и наследуем цвет */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* // Основной контейнер приложения: высота на весь экран, градиентный фон */
+.app {
+  min-height: 100vh;
+  color: white;
+  background: linear-gradient(#0b004e, #1d152f, #002834);
+}
+
+/* --- Кастомный скроллбар (WebKit-браузеры) --- */
+
+/* Ширина полосы прокрутки */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Фон трека */
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Ползунок: приглушённый фиолетовый цвет */
+::-webkit-scrollbar-thumb {
+  background: rgba(121, 39, 255, 0.3);
+  border-radius: 4px;
+}
+
+/* Ползунок при наведении */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(121, 39, 255, 0.5);
+}
