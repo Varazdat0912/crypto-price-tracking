@@ -1,17 +1,37 @@
-# React + Vite
+# CryptoPlace — Трекер криптовалют
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Веб-приложение для отслеживания цен криптовалют в реальном времени с визуализацией графиков и навигацией между страницами.
 
-Currently, two official plugins are available:
+## 🛠 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Компонент | Технология |
+|-----------|-----------|
+| **Framework** | React 19 |
+| **Сборщик** | Vite 8 |
+| **Роутинг** | React Router DOM 7 |
+| **Графики** | React Google Charts |
+| **Линтинг** | ESLint 10 |
+| **Деплой** | GitHub Pages (gh-pages) |
 
-## React Compiler
+## ✨ Возможности
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Отображение актуальных цен криптовалют
+- Интерактивные графики изменения стоимости
+- Навигация между страницами (SPA)
+- Адаптивный интерфейс
 
-## Expanding the ESLint configuration
+## 📦 Запуск
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-"# crypto-price-tracking." 
+```bash
+# Установка зависимостей
+npm install
+
+# Режим разработки
+npm run dev
+
+# Сборка для продакшена
+npm run build
+
+# Деплой на GitHub Pages
+npm run deploy
+```
